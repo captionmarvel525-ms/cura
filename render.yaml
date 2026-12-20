@@ -1,0 +1,41 @@
+# Render blueprint for the Cura API (Docker, so Tesseract is present).
+# Dashboard steps are in README.md. Values marked sync:false must be filled in Render.
+services:
+  - type: web
+    name: cura-api
+    runtime: docker
+    plan: free
+    region: singapore
+    dockerfilePath: ./cura-backend/Dockerfile
+    dockerContext: ./cura-backend
+    healthCheckPath: /health
+    autoDeploy: true
+    envVars:
+      - key: DATABASE_URL
+        fromDatabase:
+          name: cura-db
+          property: connectionString
+      - key: STORAGE_BACKEND
+        value: db
+      - key: OCR_ENGINE
+        value: auto
+      - key: JWT_SECRET
+        generateValue: true
+      - key: COOKIE_SECURE
+        value: "true"
+      - key: COOKIE_SAMESITE
+        value: none
+      - key: SESSION_TTL_MINUTES
+        value: "480"
+      - key: CORS_ORIGINS
+        sync: false
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: GEMINI_MODEL
+        value: gemini-3.5-flash-lite
+
+databases:
+  - name: cura-db
+    plan: free
+    databaseName: cura
+    user: cura

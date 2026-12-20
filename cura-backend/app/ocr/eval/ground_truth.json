@@ -1,0 +1,474 @@
+{
+  "version": 2,
+  "note": "Synthetic printed and handwriting-style pages rendered by build_samples.py. Ground truth is the text that was drawn, so failures reflect the OCR pipeline, not curation.",
+  "samples": [
+    {
+      "file": "sample_1.png",
+      "style": "printed",
+      "text": "CURA SYNTHETIC PRESCRIPTION Patient: Asha Verma Clinic: Clinic A Date: 02 Mar 2026 Doctor: Dr. Kavita Shah Rx 1. Amlodipine 5 mg OD for 30 days 2. Metformin 500 mg BD for 30 days",
+      "fields": {
+        "patient_name": "Asha Verma",
+        "clinic": "Clinic A",
+        "doc_date": "2026-03-02"
+      },
+      "medicines": [
+        {
+          "drug": "Amlodipine",
+          "strength": 5,
+          "unit": "mg",
+          "frequency": "OD",
+          "duration_days": 30
+        },
+        {
+          "drug": "Metformin",
+          "strength": 500,
+          "unit": "mg",
+          "frequency": "BD",
+          "duration_days": 30
+        }
+      ]
+    },
+    {
+      "file": "sample_2.png",
+      "style": "printed",
+      "text": "CURA SYNTHETIC PRESCRIPTION Patient: Asha Verma Clinic: Clinic B Date: 15 Apr 2026 Doctor: Dr. Sameer Kulkarni Rx 1. Atorvastatin 10 mg HS for 30 days 2. Amoxicillin 500 mg TDS for 5 days",
+      "fields": {
+        "patient_name": "Asha Verma",
+        "clinic": "Clinic B",
+        "doc_date": "2026-04-15"
+      },
+      "medicines": [
+        {
+          "drug": "Atorvastatin",
+          "strength": 10,
+          "unit": "mg",
+          "frequency": "HS",
+          "duration_days": 30
+        },
+        {
+          "drug": "Amoxicillin",
+          "strength": 500,
+          "unit": "mg",
+          "frequency": "TDS",
+          "duration_days": 5
+        }
+      ]
+    },
+    {
+      "file": "sample_3.png",
+      "style": "handwriting",
+      "text": "CURA SYNTHETIC PRESCRIPTION Patient: Asha Verma Clinic: Discharge Date: 20 May 2026 Doctor: Dr. Meera Iyer Rx 1. Amlodipine 10 mg OD for 30 days 2. Metformin 500 mg BD for 30 days",
+      "fields": {
+        "patient_name": "Asha Verma",
+        "clinic": "Discharge",
+        "doc_date": "2026-05-20"
+      },
+      "medicines": [
+        {
+          "drug": "Amlodipine",
+          "strength": 10,
+          "unit": "mg",
+          "frequency": "OD",
+          "duration_days": 30
+        },
+        {
+          "drug": "Metformin",
+          "strength": 500,
+          "unit": "mg",
+          "frequency": "BD",
+          "duration_days": 30
+        }
+      ]
+    },
+    {
+      "file": "sample_4.png",
+      "style": "printed",
+      "text": "CURA SYNTHETIC PRESCRIPTION Patient: Rohan Nair Clinic: City Care Date: 11 Jan 2026 Doctor: Dr. Anil Kapoor Rx 1. Losartan 50 mg OD for 30 days 2. Hydrochlorothiazide 12.5 mg OD for 30 days",
+      "fields": {
+        "patient_name": "Rohan Nair",
+        "clinic": "City Care",
+        "doc_date": "2026-01-11"
+      },
+      "medicines": [
+        {
+          "drug": "Losartan",
+          "strength": 50,
+          "unit": "mg",
+          "frequency": "OD",
+          "duration_days": 30
+        },
+        {
+          "drug": "Hydrochlorothiazide",
+          "strength": 12.5,
+          "unit": "mg",
+          "frequency": "OD",
+          "duration_days": 30
+        }
+      ]
+    },
+    {
+      "file": "sample_5.png",
+      "style": "printed",
+      "text": "CURA SYNTHETIC PRESCRIPTION Patient: Rohan Nair Clinic: City Care Date: 08 Feb 2026 Doctor: Dr. Anil Kapoor Rx 1. Metoprolol 25 mg BD for 30 days 2. Aspirin 75 mg OD for 30 days",
+      "fields": {
+        "patient_name": "Rohan Nair",
+        "clinic": "City Care",
+        "doc_date": "2026-02-08"
+      },
+      "medicines": [
+        {
+          "drug": "Metoprolol",
+          "strength": 25,
+          "unit": "mg",
+          "frequency": "BD",
+          "duration_days": 30
+        },
+        {
+          "drug": "Aspirin",
+          "strength": 75,
+          "unit": "mg",
+          "frequency": "OD",
+          "duration_days": 30
+        }
+      ]
+    },
+    {
+      "file": "sample_6.png",
+      "style": "printed",
+      "text": "CURA SYNTHETIC PRESCRIPTION Patient: Meena Das Clinic: Sunrise Date: 14 Mar 2026 Doctor: Dr. Leela Nambiar Rx 1. Levothyroxine 50 mcg OD for 30 days 2. Calcium 500 mg BD for 30 days",
+      "fields": {
+        "patient_name": "Meena Das",
+        "clinic": "Sunrise",
+        "doc_date": "2026-03-14"
+      },
+      "medicines": [
+        {
+          "drug": "Levothyroxine",
+          "strength": 50,
+          "unit": "mcg",
+          "frequency": "OD",
+          "duration_days": 30
+        },
+        {
+          "drug": "Calcium",
+          "strength": 500,
+          "unit": "mg",
+          "frequency": "BD",
+          "duration_days": 30
+        }
+      ]
+    },
+    {
+      "file": "sample_7.png",
+      "style": "printed",
+      "text": "CURA SYNTHETIC PRESCRIPTION Patient: Meena Das Clinic: Sunrise Date: 18 Apr 2026 Doctor: Dr. Leela Nambiar Rx 1. Levothyroxine 75 mcg OD for 30 days 2. Vitamin D 1000 units OD for 30 days",
+      "fields": {
+        "patient_name": "Meena Das",
+        "clinic": "Sunrise",
+        "doc_date": "2026-04-18"
+      },
+      "medicines": [
+        {
+          "drug": "Levothyroxine",
+          "strength": 75,
+          "unit": "mcg",
+          "frequency": "OD",
+          "duration_days": 30
+        },
+        {
+          "drug": "Vitamin D",
+          "strength": 1000,
+          "unit": "units",
+          "frequency": "OD",
+          "duration_days": 30
+        }
+      ]
+    },
+    {
+      "file": "sample_8.png",
+      "style": "printed",
+      "text": "CURA SYNTHETIC PRESCRIPTION Patient: Imran Khan Clinic: Green Cross Date: 02 May 2026 Doctor: Dr. Rakesh Bose Rx 1. Pantoprazole 40 mg OD for 14 days 2. Domperidone 10 mg TDS for 5 days",
+      "fields": {
+        "patient_name": "Imran Khan",
+        "clinic": "Green Cross",
+        "doc_date": "2026-05-02"
+      },
+      "medicines": [
+        {
+          "drug": "Pantoprazole",
+          "strength": 40,
+          "unit": "mg",
+          "frequency": "OD",
+          "duration_days": 14
+        },
+        {
+          "drug": "Domperidone",
+          "strength": 10,
+          "unit": "mg",
+          "frequency": "TDS",
+          "duration_days": 5
+        }
+      ]
+    },
+    {
+      "file": "sample_9.png",
+      "style": "handwriting",
+      "text": "CURA SYNTHETIC PRESCRIPTION Patient: Imran Khan Clinic: Green Cross Date: 06 Jun 2026 Doctor: Dr. Rakesh Bose Rx 1. Pantoprazole 40 mg OD for 14 days 2. Sucralfate 1000 mg BD for 14 days",
+      "fields": {
+        "patient_name": "Imran Khan",
+        "clinic": "Green Cross",
+        "doc_date": "2026-06-06"
+      },
+      "medicines": [
+        {
+          "drug": "Pantoprazole",
+          "strength": 40,
+          "unit": "mg",
+          "frequency": "OD",
+          "duration_days": 14
+        },
+        {
+          "drug": "Sucralfate",
+          "strength": 1000,
+          "unit": "mg",
+          "frequency": "BD",
+          "duration_days": 14
+        }
+      ]
+    },
+    {
+      "file": "sample_10.png",
+      "style": "printed",
+      "text": "CURA SYNTHETIC PRESCRIPTION Patient: Priya Menon Clinic: Lakeview Date: 25 Jan 2026 Doctor: Dr. Nisha Varma Rx 1. Cetirizine 10 mg HS for 10 days 2. Montelukast 10 mg HS for 30 days",
+      "fields": {
+        "patient_name": "Priya Menon",
+        "clinic": "Lakeview",
+        "doc_date": "2026-01-25"
+      },
+      "medicines": [
+        {
+          "drug": "Cetirizine",
+          "strength": 10,
+          "unit": "mg",
+          "frequency": "HS",
+          "duration_days": 10
+        },
+        {
+          "drug": "Montelukast",
+          "strength": 10,
+          "unit": "mg",
+          "frequency": "HS",
+          "duration_days": 30
+        }
+      ]
+    },
+    {
+      "file": "sample_11.png",
+      "style": "printed",
+      "text": "CURA SYNTHETIC PRESCRIPTION Patient: Priya Menon Clinic: Lakeview Date: 27 Feb 2026 Doctor: Dr. Nisha Varma Rx 1. Cetirizine 10 mg HS for 10 days 2. Budesonide 200 mcg BD for 30 days",
+      "fields": {
+        "patient_name": "Priya Menon",
+        "clinic": "Lakeview",
+        "doc_date": "2026-02-27"
+      },
+      "medicines": [
+        {
+          "drug": "Cetirizine",
+          "strength": 10,
+          "unit": "mg",
+          "frequency": "HS",
+          "duration_days": 10
+        },
+        {
+          "drug": "Budesonide",
+          "strength": 200,
+          "unit": "mcg",
+          "frequency": "BD",
+          "duration_days": 30
+        }
+      ]
+    },
+    {
+      "file": "sample_12.png",
+      "style": "printed",
+      "text": "CURA SYNTHETIC PRESCRIPTION Patient: Sanjay Patel Clinic: Metro Date: 09 Mar 2026 Doctor: Dr. Harish Patel Rx 1. Glimepiride 2 mg OD for 30 days 2. Metformin 1000 mg BD for 30 days",
+      "fields": {
+        "patient_name": "Sanjay Patel",
+        "clinic": "Metro",
+        "doc_date": "2026-03-09"
+      },
+      "medicines": [
+        {
+          "drug": "Glimepiride",
+          "strength": 2,
+          "unit": "mg",
+          "frequency": "OD",
+          "duration_days": 30
+        },
+        {
+          "drug": "Metformin",
+          "strength": 1000,
+          "unit": "mg",
+          "frequency": "BD",
+          "duration_days": 30
+        }
+      ]
+    },
+    {
+      "file": "sample_13.png",
+      "style": "printed",
+      "text": "CURA SYNTHETIC PRESCRIPTION Patient: Sanjay Patel Clinic: Metro Date: 13 Apr 2026 Doctor: Dr. Harish Patel Rx 1. Glimepiride 2 mg OD for 30 days 2. Sitagliptin 100 mg OD for 30 days",
+      "fields": {
+        "patient_name": "Sanjay Patel",
+        "clinic": "Metro",
+        "doc_date": "2026-04-13"
+      },
+      "medicines": [
+        {
+          "drug": "Glimepiride",
+          "strength": 2,
+          "unit": "mg",
+          "frequency": "OD",
+          "duration_days": 30
+        },
+        {
+          "drug": "Sitagliptin",
+          "strength": 100,
+          "unit": "mg",
+          "frequency": "OD",
+          "duration_days": 30
+        }
+      ]
+    },
+    {
+      "file": "sample_14.png",
+      "style": "handwriting",
+      "text": "CURA SYNTHETIC PRESCRIPTION Patient: Fatima Sheikh Clinic: Hope Date: 21 May 2026 Doctor: Dr. Yusuf Ali Rx 1. Warfarin 5 mg HS for 30 days 2. Digoxin 0.25 mg OD for 30 days",
+      "fields": {
+        "patient_name": "Fatima Sheikh",
+        "clinic": "Hope",
+        "doc_date": "2026-05-21"
+      },
+      "medicines": [
+        {
+          "drug": "Warfarin",
+          "strength": 5,
+          "unit": "mg",
+          "frequency": "HS",
+          "duration_days": 30
+        },
+        {
+          "drug": "Digoxin",
+          "strength": 0.25,
+          "unit": "mg",
+          "frequency": "OD",
+          "duration_days": 30
+        }
+      ]
+    },
+    {
+      "file": "sample_15.png",
+      "style": "printed",
+      "text": "CURA SYNTHETIC PRESCRIPTION Patient: Fatima Sheikh Clinic: Hope Date: 25 Jun 2026 Doctor: Dr. Yusuf Ali Rx 1. Warfarin 5 mg HS for 30 days 2. Furosemide 40 mg OD for 30 days",
+      "fields": {
+        "patient_name": "Fatima Sheikh",
+        "clinic": "Hope",
+        "doc_date": "2026-06-25"
+      },
+      "medicines": [
+        {
+          "drug": "Warfarin",
+          "strength": 5,
+          "unit": "mg",
+          "frequency": "HS",
+          "duration_days": 30
+        },
+        {
+          "drug": "Furosemide",
+          "strength": 40,
+          "unit": "mg",
+          "frequency": "OD",
+          "duration_days": 30
+        }
+      ]
+    },
+    {
+      "file": "sample_16.png",
+      "style": "printed",
+      "text": "CURA SYNTHETIC PRESCRIPTION Patient: Arun Joshi Clinic: Wellness Date: 03 Jul 2026 Doctor: Dr. Sneha Kulkarni Rx 1. Sertraline 50 mg OD for 30 days 2. Clonazepam 0.5 mg HS for 30 days",
+      "fields": {
+        "patient_name": "Arun Joshi",
+        "clinic": "Wellness",
+        "doc_date": "2026-07-03"
+      },
+      "medicines": [
+        {
+          "drug": "Sertraline",
+          "strength": 50,
+          "unit": "mg",
+          "frequency": "OD",
+          "duration_days": 30
+        },
+        {
+          "drug": "Clonazepam",
+          "strength": 0.5,
+          "unit": "mg",
+          "frequency": "HS",
+          "duration_days": 30
+        }
+      ]
+    },
+    {
+      "file": "sample_17.png",
+      "style": "printed",
+      "text": "CURA SYNTHETIC PRESCRIPTION Patient: Arun Joshi Clinic: Wellness Date: 07 Aug 2026 Doctor: Dr. Sneha Kulkarni Rx 1. Sertraline 100 mg OD for 30 days 2. Clonazepam 0.5 mg HS for 30 days",
+      "fields": {
+        "patient_name": "Arun Joshi",
+        "clinic": "Wellness",
+        "doc_date": "2026-08-07"
+      },
+      "medicines": [
+        {
+          "drug": "Sertraline",
+          "strength": 100,
+          "unit": "mg",
+          "frequency": "OD",
+          "duration_days": 30
+        },
+        {
+          "drug": "Clonazepam",
+          "strength": 0.5,
+          "unit": "mg",
+          "frequency": "HS",
+          "duration_days": 30
+        }
+      ]
+    },
+    {
+      "file": "sample_18.png",
+      "style": "handwriting",
+      "text": "CURA SYNTHETIC PRESCRIPTION Patient: Neha Gupta Clinic: Apollo Date: 12 Sep 2026 Doctor: Dr. Vikram Singh Rx 1. Azithromycin 500 mg OD for 3 days 2. Paracetamol 650 mg TDS for 5 days",
+      "fields": {
+        "patient_name": "Neha Gupta",
+        "clinic": "Apollo",
+        "doc_date": "2026-09-12"
+      },
+      "medicines": [
+        {
+          "drug": "Azithromycin",
+          "strength": 500,
+          "unit": "mg",
+          "frequency": "OD",
+          "duration_days": 3
+        },
+        {
+          "drug": "Paracetamol",
+          "strength": 650,
+          "unit": "mg",
+          "frequency": "TDS",
+          "duration_days": 5
+        }
+      ]
+    }
+  ]
+}

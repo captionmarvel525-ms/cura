@@ -1,0 +1,67 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+frontend/dist/
+frontend/.vite/
+build/
+dist/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+htmlcov/
+.coverage
+
+# Secrets: never commit real keys
+.env
+.env.*
+!.env.example
+!*.env.example
+!.env.local.example
+*.pem
+*.key
+
+# Local data and patient uploads
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+cura-backend/cura.db
+cura-backend/cura.db.*
+cura-backend/storage/
+cura-backend/samples/
+cura-backend/sample_data/
+uploads/
+storage/
+exports/
+*.tsbuildinfo
+
+# OCR evaluation output and caches
+cura-backend/app/ocr/eval/eval_report.json
+cura-backend/app/ocr/eval/eval_console.txt
+cura-backend/app/ocr/eval/samples/*.png
+
+# Editors and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Unrelated workspaces in this folder (this repository publishes Cura only)
+/backend/
+/civicforce-app/
+/CIVICFORCE-website/
+/MerchentOps/
+/radar/
+/exports/
+/Gemini_Generated_Image_*.png
+/package-lock.json
+
+# Logs
+*.log
+npm-debug.log*

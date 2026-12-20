@@ -1,0 +1,323 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*
+ * Cura design tokens. Change colours here only.
+ * Cream #F4EEE2, near-black #121212, bright orange #FF5B14.
+ * Bright orange is used for borders, icons and hover fills with near-black text.
+ * Orange text uses --accent-ink (#A83A08) so normal text meets WCAG AA on cream.
+ */
+:root {
+  --cream: #f4eee2;
+  --ink: #121212;
+  --accent: #ff5b14;
+  --accent-ink: #a83a08;
+  --bg: var(--cream);
+  --surface: #fffcf5;
+  --surface-2: #efe6d6;
+  --text: var(--ink);
+  --muted: #5c5348;
+  --primary: var(--accent-ink);
+  --primary-contrast: #fffcf5;
+  --primary-soft: #fbe3d5;
+  --warning: #8a4300;
+  --warning-soft: #ffe8d1;
+  --verified: #1f6b45;
+  --verified-soft: #ddeee2;
+  --error: #a32020;
+  --error-soft: #fbe0dc;
+  --border: #d9cfc0;
+  --ring: var(--accent-ink);
+  --glass: rgba(255, 252, 245, 0.82);
+  --shadow: 0 18px 40px -30px rgb(18 18 18 / 0.45);
+  color-scheme: light;
+}
+
+.dark {
+  --bg: #121212;
+  --surface: #1a1a1a;
+  --surface-2: #211d19;
+  --text: #f4eee2;
+  --muted: #c5bbae;
+  --primary: #ff9a62;
+  --primary-contrast: #121212;
+  --primary-soft: #2a211b;
+  --accent: #ff7a3d;
+  --accent-ink: #ffb38a;
+  --warning: #ffb067;
+  --warning-soft: #33220f;
+  --verified: #7fd3a2;
+  --verified-soft: #12281d;
+  --error: #ff9b8f;
+  --error-soft: #331615;
+  --border: #37312b;
+  --ring: #ffb38a;
+  --glass: rgba(26, 26, 26, 0.84);
+  --shadow: 0 18px 40px -30px rgb(0 0 0 / 0.8);
+  color-scheme: dark;
+}
+
+html[data-contrast='high'] {
+  --bg: #ffffff;
+  --surface: #ffffff;
+  --surface-2: #f4eee2;
+  --text: #000000;
+  --muted: #1f1f1f;
+  --primary: #7a2a05;
+  --primary-contrast: #ffffff;
+  --primary-soft: #ffffff;
+  --accent: #ff5b14;
+  --accent-ink: #7a2a05;
+  --warning: #5c2d00;
+  --warning-soft: #ffffff;
+  --verified: #004d26;
+  --verified-soft: #ffffff;
+  --error: #8f0000;
+  --error-soft: #ffffff;
+  --border: #000000;
+  --ring: #7a2a05;
+  --glass: #ffffff;
+  color-scheme: light;
+}
+
+html.dark[data-contrast='high'] {
+  --bg: #000000;
+  --surface: #000000;
+  --surface-2: #121212;
+  --text: #ffffff;
+  --muted: #f4eee2;
+  --primary: #ffb38a;
+  --primary-contrast: #000000;
+  --primary-soft: #000000;
+  --accent: #ff7a3d;
+  --accent-ink: #ffcfae;
+  --warning: #ffc78a;
+  --warning-soft: #000000;
+  --verified: #8ee6b4;
+  --verified-soft: #000000;
+  --error: #ffb1a8;
+  --error-soft: #000000;
+  --border: #ffffff;
+  --ring: #ffcfae;
+  --glass: #000000;
+  color-scheme: dark;
+}
+
+html[data-large-text='true'] {
+  font-size: 18px;
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+    /* Paint the cream on the root element so the fixed -z-10 helix canvas sits
+       above it and below normal page content. Body stays transparent. */
+    background-color: var(--bg);
+  }
+  body {
+    @apply font-sans text-text antialiased;
+    min-height: 100vh;
+    background-image: radial-gradient(circle at 12% 0%, rgb(255 91 20 / 0.08), transparent 34rem);
+    background-repeat: no-repeat;
+  }
+  .dark body {
+    background-image: radial-gradient(circle at 12% 0%, rgb(255 122 61 / 0.1), transparent 34rem);
+  }
+  * {
+    border-color: var(--border);
+  }
+  :focus-visible {
+    outline: 3px solid var(--ring);
+    outline-offset: 3px;
+    border-radius: 8px;
+  }
+  ::selection {
+    background: var(--accent);
+    color: #121212;
+  }
+  h1,
+  h2 {
+    @apply font-display font-light tracking-tight;
+  }
+  h3,
+  h4 {
+    @apply tracking-tight;
+  }
+  input,
+  textarea,
+  select,
+  button {
+    font: inherit;
+  }
+  table {
+    border-collapse: separate;
+    border-spacing: 0;
+  }
+}
+
+@layer components {
+  .display-face {
+    font-family: theme('fontFamily.display');
+    font-weight: 300;
+    letter-spacing: -0.035em;
+  }
+  .eyebrow {
+    @apply inline-flex items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.22em] text-primary;
+  }
+  .glass {
+    background: var(--glass);
+    backdrop-filter: blur(18px) saturate(1.05);
+    border: 1px solid color-mix(in srgb, var(--border) 80%, transparent);
+    box-shadow: var(--shadow);
+  }
+  .surface-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    box-shadow: var(--shadow);
+  }
+  .mesh-hero {
+    background:
+      radial-gradient(720px 440px at 88% 8%, rgb(255 91 20 / 0.14), transparent 65%),
+      radial-gradient(560px 380px at 10% 100%, rgb(255 91 20 / 0.08), transparent 60%),
+      transparent;
+  }
+  .hero-rule {
+    height: 1px;
+    background: linear-gradient(90deg, var(--accent), transparent 72%);
+    opacity: 0.7;
+  }
+  .feature-card {
+    @apply flex min-h-[210px] flex-col justify-between rounded-3xl border border-line bg-surface p-6 transition duration-300;
+    box-shadow: var(--shadow);
+  }
+  .feature-card:hover,
+  .feature-card:focus-within {
+    border-color: var(--accent);
+    transform: translateY(-4px);
+    box-shadow: 0 24px 48px -30px rgb(255 91 20 / 0.55);
+  }
+  .feature-card .feature-number {
+    @apply text-xs font-semibold tracking-[0.22em] text-primary;
+  }
+  .accent-link {
+    @apply font-semibold text-primary underline decoration-[var(--accent)] decoration-2 underline-offset-4 transition hover:text-text hover:decoration-[var(--accent-ink)];
+  }
+  .skeleton {
+    background: linear-gradient(
+      90deg,
+      color-mix(in srgb, var(--border) 55%, transparent) 25%,
+      color-mix(in srgb, var(--border) 22%, transparent) 37%,
+      color-mix(in srgb, var(--border) 55%, transparent) 63%
+    );
+    background-size: 400% 100%;
+    animation: shimmer 1.8s linear infinite;
+  }
+  .status-pill {
+    @apply inline-flex items-center gap-1.5 rounded-full border px-2.5 py-1 text-xs font-semibold;
+  }
+  .focusable-row:focus-within {
+    box-shadow: inset 3px 0 0 var(--accent);
+  }
+  .field-shell {
+    @apply flex h-12 items-stretch overflow-hidden rounded-2xl border border-line bg-surface transition;
+  }
+  .field-shell:focus-within {
+    border-color: var(--accent);
+    box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 22%, transparent);
+  }
+  .field-shell select,
+  .field-shell input {
+    @apply h-full border-0 bg-transparent shadow-none focus:ring-0;
+  }
+  .soft-panel {
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+  }
+}
+
+html[data-no-colour='true'] .status-pill {
+  background: transparent !important;
+  border: 2px solid currentColor !important;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+html[data-no-colour='true'] .status-dot {
+  display: none;
+}
+
+html[data-kbd-hints='true'] kbd {
+  display: inline-flex !important;
+}
+
+kbd {
+  display: none;
+}
+
+html[data-kbd-hints='true'] [data-shortcut]::after {
+  content: attr(data-shortcut);
+  margin-left: 0.45rem;
+  font-size: 0.62rem;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 0.05rem 0.28rem;
+  color: var(--muted);
+  font-weight: 500;
+}
+
+[data-reduced-motion='true'] *,
+[data-reduced-motion='true'] *::before,
+[data-reduced-motion='true'] *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.01ms !important;
+  scroll-behavior: auto !important;
+}
+
+.skip-link {
+  position: fixed;
+  top: -100px;
+  left: 16px;
+  z-index: 100;
+  background: var(--surface);
+  color: var(--text);
+  border: 2px solid var(--accent);
+  border-radius: 10px;
+  padding: 10px 16px;
+  font-weight: 700;
+  transition: top 0.15s ease;
+}
+.skip-link:focus {
+  top: 12px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-thumb {
+  background: color-mix(in srgb, var(--muted) 35%, transparent);
+  border-radius: 999px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+@media (max-width: 400px) {
+  .feature-card {
+    min-height: 0;
+    padding: 1.25rem;
+  }
+}

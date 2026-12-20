@@ -1,0 +1,11 @@
+# Netlify configuration for the Cura frontend.
+# Deploy from the repository root so the base directory below applies.
+[build]
+  base = "frontend"
+  command = "npm run build"
+  publish = "dist"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
