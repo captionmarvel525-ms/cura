@@ -10,7 +10,7 @@ Cura is a medication reconciliation web app. It reads prescription images or PDF
 
 The frontend is deployed automatically to GitHub Pages on every push to `main`.
 
-- Live UI: `https://<your-github-username>.github.io/<repo-name>/`
+- Live UI:https://captionmarvel525-ms.github.io/cura/
 - The full app needs a backend API for sign-in, uploads, OCR, sharing, and audit. GitHub Pages hosts only the static frontend.
 - To make the live site fully functional, deploy `cura-backend` (Render/Docker instructions below) and set a GitHub Actions repository variable named `VITE_API_URL` to your backend URL (for example `https://cura-api.onrender.com`). Then re-run the “Deploy Cura frontend to GitHub Pages” workflow.
 
